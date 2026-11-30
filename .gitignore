@@ -1,0 +1,19 @@
+# SQLite dev
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+# Env secrets (contoh aman di .env.example)
+.env
+
+# Build output
+/server
+*.exe
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
